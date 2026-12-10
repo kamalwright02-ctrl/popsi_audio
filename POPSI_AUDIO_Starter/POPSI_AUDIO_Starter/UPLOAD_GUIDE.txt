@@ -1,0 +1,17 @@
+POPSI AUDIO – FILE MAP
+
+Upload the contents of this folder to the root of your GitHub repository.
+Keep the folder structure exactly as shown:
+
+CMakeLists.txt
+README.md
+Source/
+  PluginProcessor.h
+  PluginProcessor.cpp
+  PluginEditor.h
+  PluginEditor.cpp
+.github/
+  workflows/
+    build.yml
+
+The .github folder is hidden because its name begins with a dot. It must still be included.
